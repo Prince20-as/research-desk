@@ -1,0 +1,175 @@
+{
+ "v": 1,
+ "papers": [
+  {
+   "id": "p-energy",
+   "title": "Energy poverty, spatial spillovers, and human capital formation across 36 African countries",
+   "status": "Published",
+   "people": [
+    {
+     "name": "Jie Liu",
+     "role": "Co-author"
+    },
+    {
+     "name": "Prince Nyarko Asare",
+     "role": "Corresponding author"
+    },
+    {
+     "name": "Frank Agyemang Karikari",
+     "role": "Co-author"
+    },
+    {
+     "name": "Seth Acquah Boateng",
+     "role": "Co-author"
+    }
+   ],
+   "subs": [
+    {
+     "journal": "Journal of Poverty",
+     "date": "",
+     "outcome": "Accepted",
+     "decided": ""
+    }
+   ],
+   "target": "",
+   "deadline": "",
+   "link": "",
+   "next": "",
+   "notes": "Published online 25 November 2026.",
+   "u": 1,
+   "c": 1
+  },
+  {
+   "id": "p-finsec",
+   "title": "Financial security and mental health across countries",
+   "status": "Revising",
+   "people": [],
+   "subs": [
+    {
+     "journal": "Journal of Social Policy",
+     "date": "",
+     "outcome": "Awaiting decision",
+     "decided": ""
+    }
+   ],
+   "target": "",
+   "deadline": "",
+   "link": "",
+   "next": "Confirm the journal has the corrected cover letter",
+   "notes": "Uses the World Risk Poll. The wrong cover letter was uploaded at first. Replace this working title with the exact one.",
+   "u": 1798604787045,
+   "c": 2
+  },
+  {
+   "id": "p-strain",
+   "title": "Financial strain and subjective wellbeing in later life: the moderating role of retirement status and retirement route in the UK",
+   "status": "Submitted",
+   "people": [],
+   "subs": [],
+   "target": "Journal of the Economics of Ageing",
+   "deadline": "",
+   "link": "",
+   "next": "Finish the submission and cover letter",
+   "notes": "UKHLS waves 1 to 15. Files in C:\\CHINA PAPERS\\Concept 6.",
+   "u": 1798604799839,
+   "c": 3
+  },
+  {
+   "id": "p-heat",
+   "title": "How Heat Raises Food Prices: The Staple Harvest Channel in 163 Countries",
+   "status": "Revising",
+   "people": [],
+   "subs": [
+    {
+     "journal": "Food Policy",
+     "date": "",
+     "outcome": "Rejected",
+     "decided": ""
+    }
+   ],
+   "target": "",
+   "deadline": "",
+   "link": "",
+   "next": "Revise and choose the next journal",
+   "notes": "Rejected after review, December 2026. FAOSTAT data.",
+   "u": 1,
+   "c": 4
+  },
+  {
+   "id": "p-gov",
+   "title": "Does industrial structure condition the income returns to governance? Spatial evidence from Sub-Saharan Africa",
+   "status": "Submitted",
+   "people": [],
+   "subs": [],
+   "target": "",
+   "deadline": "",
+   "link": "",
+   "next": "Complete the revised manuscript",
+   "notes": "Spatial Durbin model.",
+   "u": 1798604772659,
+   "c": 5
+  }
+ ],
+ "concepts": [],
+ "goals": [],
+ "todos": [],
+ "aims": [],
+ "entries": [],
+ "budgets": [],
+ "deleted": {
+  "c-adapt": 1798602955575,
+  "c-agrifirm": 1798603028658,
+  "c-cheap": 1798604667814,
+  "c-climate": 1798603173001,
+  "c-co2": 1798604645402,
+  "c-cohere": 1798604632177,
+  "c-credit": 1798602888283,
+  "c-deposit": 1798602914924,
+  "c-digital": 1798604658295,
+  "c-dirty": 1798603168062,
+  "c-edu": 1798604640697,
+  "c-fdi": 1798603035650,
+  "c-fha": 1798603008375,
+  "c-g20": 1798603014940,
+  "c-gender": 1798604624180,
+  "c-ghana": 1798602966935,
+  "c-harvest": 1798604620207,
+  "c-health": 1798603187449,
+  "c-herd": 1798604636390,
+  "c-hidden": 1798604653911,
+  "c-hours": 1798604606424,
+  "c-insec": 1798604628183,
+  "c-isew": 1798603021752,
+  "c-jobins": 1798604597700,
+  "c-maputo": 1798603163015,
+  "c-pig": 1798604611420,
+  "c-retire": 1798603183299,
+  "c-self": 1798604602122,
+  "c-trade": 1798604615853,
+  "c-worry": 1798603177688,
+  "p-dark": 1798604732322,
+  "p-ecowas": 1798604722641,
+  "p-envtax": 1798604729177,
+  "p-irp": 1798604746612,
+  "p-pass": 1798604738804,
+  "p-poland": 1798604726257,
+  "p-urban": 1798604735456
+ },
+ "settings": {
+  "u": 0,
+  "focusYear": 2027,
+  "currency": "CNY",
+  "categories": [
+   "Rent",
+   "Food",
+   "Transport",
+   "Phone and internet",
+   "Tuition and fees",
+   "Research costs",
+   "Health",
+   "Family support",
+   "Leisure",
+   "Other"
+  ]
+ }
+}
